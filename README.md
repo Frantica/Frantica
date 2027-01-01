@@ -1,64 +1,38 @@
-<h1 align="center">Hi, I'm Abhijeet 👋</h1>
-<h3 align="center">Android Engineer · 5+ years · Kotlin · Media & offline-first apps · apps with 100M+ installs</h3>
+# Abhijeet Mutum
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/abhijeemtutum"><img src="https://img.shields.io/badge/LinkedIn-abhijeemtutum-0A66C2?logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:abhijeetmutum8@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?logo=gmail&logoColor=white" /></a>
-  <img src="https://img.shields.io/badge/Open%20to-Senior%20Android%20%2F%20KMP%20roles-3DDC84?logo=android&logoColor=white" />
-</p>
+Mobile engineer with 4+ years of experience building native Android apps in Kotlin, Java and Jetpack Compose. I work across architecture, development, release and long-term maintenance, including an app with 100M+ installs.
 
----
+Based in Bangalore, working remotely, and focused on SDE-2 and SDE-3 roles.
 
-### 🚀 About me
-- 🎧 Over 4 years at Apps10x, about 3 of them as the **primary Android developer on Muzio Player** (100M+ installs): Android Auto, new audio formats, and a redesign recognised by Google.
-- 📄 Rebuilt **ScanIt** (AI document scanner) with a teammate from a crash-prone codebase into a stable, clean-architecture app used by **500K+** people.
-- 🛠️ Indie developer: I build, ship and maintain my own apps on **Google Play and the App Store**.
-- 🤖 Exploring **Kotlin Multiplatform**; AI-assisted development is part of my daily workflow.
-- 📍 Imphal, Manipur, India · Open to new roles.
+[Portfolio](https://frantica.github.io/abhijeetmutum/) &nbsp;|&nbsp; [Resume](https://frantica.github.io/abhijeetmutum/Abhijeet_Mutum_Resume.pdf) &nbsp;|&nbsp; [LinkedIn](https://www.linkedin.com/in/abhijeemtutum) &nbsp;|&nbsp; [Email](mailto:abhijeetmutum8@gmail.com)
 
-### 📱 Apps I have built and worked on
+## Open source
 
-| App | What it is | Reach |
-|---|---|---|
-| <img src="assets/icons/ongaku.png" width="32" align="center" alt=""> &nbsp;**Ongaku** · [Play](https://play.google.com/store/apps/details?id=com.ongaku) | My own app: offline music player with equalizer, gapless playback, Android Auto and Cast | **10K+** Play Store |
-| <img src="assets/icons/kumsing.png" width="32" align="center" alt=""> &nbsp;**Kumsing** · [Play](https://play.google.com/store/apps/details?id=com.kanglalabs.kumsing) · [App Store](https://apps.apple.com/in/app/kumsing-manipuri-calendar-2026/id6804580494) | My own app: Manipuri (Meitei) calendar with festivals, widgets and reminders | **10K+** Play · **5K+** App Store |
-| <img src="assets/icons/muzio.png" width="32" align="center" alt=""> &nbsp;**Muzio Player** *(Apps10x)* · [Play](https://play.google.com/store/apps/details?id=com.shaiban.audioplayer.mplayer) | Music & video player: Android Auto, MP4 cutter | **100M+** Play Store |
-| <img src="assets/icons/scanit.png" width="32" align="center" alt=""> &nbsp;**ScanIt**, now listed as SnapScanner *(Apps10x)* · [Play](https://play.google.com/store/apps/details?id=com.apps10x.scannerapp) | AI document scanner | **500K+** Play Store |
+### [PaneUI](https://github.com/Frantica/PaneUI)
 
-### 📈 App numbers
+A Compose Multiplatform UI library with 40+ components and two materials over one API: a quiet Matte and a refractive Glass. Version 0.1.0 is on Maven Central. Android is feature-complete and iOS is experimental. [Open the live demo](https://frantica.github.io/PaneUI/)
 
-<p align="center">
-  <a href="https://play.google.com/store/apps/details?id=com.ongaku"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/ongaku-dark.svg"><img src="assets/stats/ongaku-light.svg" width="49%" alt="Ongaku: 48.6K new users on Google Play, 5.2K monthly active, 1.5K daily active"></picture></a>
-  <a href="https://play.google.com/store/apps/details?id=com.kanglalabs.kumsing"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/stats/kumsing-dark.svg"><img src="assets/stats/kumsing-light.svg" width="49%" alt="Kumsing: 10K new users on Google Play, 7.1K monthly active, 1.4K daily active"></picture></a>
-</p>
+<a href="https://frantica.github.io/PaneUI/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Frantica/PaneUI/main/docs/gallery/showcase-wall-dark.png"><img src="https://raw.githubusercontent.com/Frantica/PaneUI/main/docs/gallery/showcase-wall-light.png" alt="Small app screens built with PaneUI"></picture></a>
 
-<p align="center"><sub>Ratings refresh daily from the India storefront. Everything else: Play Console snapshot, 25 Nov 2026.<br>* Ongaku: 18 Nov. Kumsing: 28-day average.</sub></p>
+### [meitei-calendar-kmp](https://github.com/Frantica/meitei-calendar-kmp)
 
-### ⭐ Featured open source
+A Kotlin Multiplatform library for the Meitei lunar calendar. Dates are computed from new moons, the position of the Sun and sunrise, so there are no tables to update. [Open the live demo](https://frantica.github.io/meitei-calendar-kmp/)
 
-**[meitei-calendar-kmp](https://github.com/Frantica/meitei-calendar-kmp)**: a Kotlin Multiplatform library for the Meitei lunar calendar, computed astronomically, with a Compose Multiplatform demo for Android, desktop and web; library tests also run on iOS. **[▶ Live demo](https://frantica.github.io/meitei-calendar-kmp/)**
+## Apps
 
-<p align="center"><a href="https://frantica.github.io/meitei-calendar-kmp/"><img src="https://raw.githubusercontent.com/Frantica/meitei-calendar-kmp/main/docs/demo.gif" width="300" alt="meitei-calendar-kmp demo" /></a></p>
+| | App | My work | Installs |
+|---|---|---|---|
+| <img src="assets/icons/muzio.png" width="40" alt=""> | [Muzio Player](https://play.google.com/store/apps/details?id=com.shaiban.audioplayer.mplayer)<br>Apps10x | Core Android engineer for three years: playback engine, library sync, Android Auto and billing | 100M+ |
+| <img src="assets/icons/scanit.png" width="40" alt=""> | [SnapScanner](https://play.google.com/store/apps/details?id=com.apps10x.scannerapp)<br>Apps10x | One of two engineers who took it from a crash-prone codebase to a stable app on Clean Architecture | 500K+ |
+| <img src="assets/icons/ongaku.png" width="40" alt=""> | [Ongaku](https://play.google.com/store/apps/details?id=com.ongaku)<br>My own app | Music player on my own FFmpeg audio engine, with parametric EQ, Android Auto and Cast | 50K+ |
+| <img src="assets/icons/kumsing.png" width="40" alt=""> | Kumsing<br>My own app | Manipuri calendar for [Android](https://play.google.com/store/apps/details?id=com.kanglalabs.kumsing) and [iPhone](https://apps.apple.com/app/id6804580494), including the calendar engine and the design | 10K+ |
 
-### 🧰 Tech stack
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,java,androidstudio,gradle,firebase,git,github,githubactions&perline=10" />
-</p>
+These apps are closed source. The [portfolio](https://frantica.github.io/abhijeetmutum/) covers how each one was built.
 
-**Android:** Kotlin · Java · Android SDK · Jetpack Components · Coroutines · Media3 / ExoPlayer · Android Auto  
-**Architecture:** Clean Architecture · MVVM · Dagger-Hilt · Object-oriented design · Design patterns  
-**Multiplatform:** Kotlin Multiplatform · Compose Multiplatform  
-**Networking:** Retrofit · REST APIs · Firebase (Firestore, Cloud Messaging)  
-**Tools:** Git · GitHub Actions · AI coding assistants
+## Skills
 
-### 📊 GitHub stats
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Frantica&show_icons=true&hide_border=true&theme=tokyonight&count_private=true" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Frantica&layout=compact&hide_border=true&theme=tokyonight" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=Frantica&hide_border=true&theme=tokyonight" />
-</p>
-
----
-<p align="center"><i>Building fast, stable, delightful Android apps, one release at a time.</i></p>
+- **Android:** Kotlin, Java, Jetpack Compose, XML Views, Coroutines, Flow, Room, Hilt, WorkManager
+- **Architecture:** Clean Architecture, MVVM, MVI, multi-module apps, SOLID, design patterns
+- **Cross-platform:** Kotlin Multiplatform, Compose Multiplatform
+- **Media:** FFmpeg, Media3, ExoPlayer, MediaSession, Android Auto, CameraX
+- **Quality and release:** JUnit, MockK, Espresso, GitHub Actions, Crashlytics, Play Console
