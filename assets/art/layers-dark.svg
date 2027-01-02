@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 436" width="840" height="436" role="img" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif">
+<title>A tap travels down through the UI, presentation, domain, data and platform layers, and new state comes back up</title>
+<style>
+text{fill:#f1f1f5}.n{font-size:20px;font-weight:700}.q{font-size:14px;fill:#a0a2af}.t{font-size:17px;font-weight:500}.r{font-size:15px;font-weight:600;fill:#8f95f5}
+.lit{fill:#292c4a;stroke:#8f95f5;stroke-width:1.500;opacity:0}.dot{fill:#8f95f5}.up{opacity:0}
+@media (prefers-reduced-motion:no-preference){.lit{animation:lit 7s ease-out infinite}.down{animation:down 7s linear infinite}.up{animation:up 7s linear infinite}}
+@keyframes lit{0%{opacity:0}3%{opacity:1}13%,100%{opacity:0}}
+@keyframes down{0%{transform:none;opacity:1}45%{transform:translateY(370px);opacity:1}46%,99%{transform:translateY(370px);opacity:0}100%{transform:none;opacity:0}}
+@keyframes up{0%,44%{transform:translateY(370px);opacity:0}45%{transform:translateY(370px);opacity:1}90%{transform:none;opacity:1}97%,100%{transform:none;opacity:0}}
+</style>
+<text class="r" x="18" y="30">Tap goes down</text><text class="r" x="822" y="30" text-anchor="end">State comes up</text>
+<path d="M26 52V422" stroke="#2a2d36" stroke-width="2" stroke-linecap="round"/><path d="M814 52V422" stroke="#2a2d36" stroke-width="2" stroke-linecap="round"/>
+<rect x="52.5" y="52.5" width="735" height="65" rx="20" fill="#15171d" stroke="#2a2d36"/><rect class="lit" style="animation-delay:-6.93s" x="52" y="52" width="736" height="66" rx="20"/><rect class="lit" style="animation-delay:-1.27s" x="52" y="52" width="736" height="66" rx="20"/>
+<text class="n" x="76" y="82">UI</text><text class="q" x="76" y="102">Draws state, sends events</text>
+<text class="t" x="296" y="91">Compose</text><text class="t" x="414" y="91">Material 3</text><text class="t" x="532" y="91">XML Views</text><text class="t" x="650" y="91">Widgets</text>
+<rect x="52.5" y="128.5" width="735" height="65" rx="20" fill="#15171d" stroke="#2a2d36"/><rect class="lit" style="animation-delay:-6.30s" x="52" y="128" width="736" height="66" rx="20"/><rect class="lit" style="animation-delay:-1.90s" x="52" y="128" width="736" height="66" rx="20"/>
+<text class="n" x="76" y="158">Presentation</text><text class="q" x="76" y="178">Turns events into state</text>
+<text class="t" x="296" y="167">MVVM</text><text class="t" x="414" y="167">MVI</text><text class="t" x="532" y="167">ViewModel</text><text class="t" x="650" y="167">Navigation</text>
+<rect x="52.5" y="204.5" width="735" height="65" rx="20" fill="#15171d" stroke="#2a2d36"/><rect class="lit" style="animation-delay:-5.67s" x="52" y="204" width="736" height="66" rx="20"/><rect class="lit" style="animation-delay:-2.52s" x="52" y="204" width="736" height="66" rx="20"/>
+<text class="n" x="76" y="234">Domain</text><text class="q" x="76" y="254">Rules, with no Android code</text>
+<text class="t" x="296" y="243">Use cases</text><text class="t" x="414" y="243">Coroutines</text><text class="t" x="532" y="243">Flow</text><text class="t" x="650" y="243">Kotlin</text>
+<rect x="52.5" y="280.5" width="735" height="65" rx="20" fill="#15171d" stroke="#2a2d36"/><rect class="lit" style="animation-delay:-5.04s" x="52" y="280" width="736" height="66" rx="20"/><rect class="lit" style="animation-delay:-3.16s" x="52" y="280" width="736" height="66" rx="20"/>
+<text class="n" x="76" y="310">Data</text><text class="q" x="76" y="330">One source of truth</text>
+<text class="t" x="296" y="319">Room</text><text class="t" x="414" y="319">DataStore</text><text class="t" x="532" y="319">Retrofit</text><text class="t" x="650" y="319">Ktor</text>
+<rect x="52.5" y="356.5" width="735" height="65" rx="20" fill="#15171d" stroke="#2a2d36"/><rect class="lit" style="animation-delay:-4.42s" x="52" y="356" width="736" height="66" rx="20"/><rect class="lit" style="animation-delay:-3.79s" x="52" y="356" width="736" height="66" rx="20"/>
+<text class="n" x="76" y="386">Platform</text><text class="q" x="76" y="406">Audio, camera and the car</text>
+<text class="t" x="296" y="395">Media3</text><text class="t" x="414" y="395">FFmpeg</text><text class="t" x="532" y="395">CameraX</text><text class="t" x="650" y="395">Android Auto</text>
+<circle class="dot down" cx="26" cy="52" r="8"/><circle class="dot up" cx="814" cy="52" r="8"/>
+</svg>
