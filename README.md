@@ -1,6 +1,6 @@
 # Native Android Developer
 
-**Kotlin · Jetpack Compose · Kotlin Multiplatform · Android Auto · Java**
+**Android · Kotlin · Jetpack Compose · Kotlin Multiplatform · Android Auto · Java**
 
 I have 4+ years of experience building and shipping production apps, three of them as a core engineer on a music player with 100M+ installs. I have shipped Android Auto support in two apps.
 
